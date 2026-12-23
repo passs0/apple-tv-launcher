@@ -1,4 +1,4 @@
-<h1 align="center">AppleTVLauncher</h1>
+<h1 align="center">Apple TV Launcher</h1>
 
 <p align="center">
   A lightweight tvOS-inspired Liquid Glass home screen launcher for Android TV and Google TV.
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/preview.png" width="680" alt="AppleTVLauncher" />
+  <img src="assets/preview.png" width="680" alt="Apple TV Launcher" />
 </p>
 
 ---
@@ -26,10 +26,10 @@
 
 ## Install
 
-Download **`app-release.apk`** from [Releases](https://github.com/passs0/AppleTVLauncher/releases/latest) and install over ADB:
+Download **`AppleTVLauncher-v1.1.0.apk`** from [Releases](https://github.com/passs0/AppleTVLauncher/releases/latest) and install over ADB:
 
 ```zsh
-adb install -r app-release.apk
+adb install -r AppleTVLauncher-v1.1.0.apk
 ```
 
 Enable the Home/Input/Settings override service and media listener:
