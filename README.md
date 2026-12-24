@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/passs0/AppleTVLauncher/releases/latest"><img src="https://img.shields.io/github/v/release/passs0/AppleTVLauncher?label=Latest%20Release&color=007AFF" alt="Latest Release" /></a>
+  <a href="https://github.com/passs0/apple-tv-launcher/releases/latest"><img src="https://img.shields.io/github/v/release/passs0/apple-tv-launcher?label=Latest%20Release&color=007AFF" alt="Latest Release" /></a>
   <img src="https://img.shields.io/badge/Android%20TV-API%2029%2B-black?logo=android" alt="Android TV API 29+" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License" /></a>
 </p>
@@ -26,7 +26,7 @@
 
 ## Install
 
-Download **`AppleTVLauncher-v1.1.0.apk`** from [Releases](https://github.com/passs0/AppleTVLauncher/releases/latest) and install over ADB:
+Download **`AppleTVLauncher-v1.1.0.apk`** from [Releases](https://github.com/passs0/apple-tv-launcher/releases/latest) and install over ADB:
 
 ```zsh
 adb install -r AppleTVLauncher-v1.1.0.apk
@@ -43,7 +43,7 @@ adb shell cmd notification allow_listener com.appletvlauncher.tv/com.appletvlaun
 ## Build from source
 
 ```zsh
-git clone https://github.com/passs0/AppleTVLauncher.git && cd AppleTVLauncher
+git clone https://github.com/passs0/apple-tv-launcher.git && cd apple-tv-launcher
 gradle assembleRelease
 ```
 
