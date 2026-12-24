@@ -26,10 +26,10 @@
 
 ## Install
 
-Download **`AppleTVLauncher-v1.1.0.apk`** from [Releases](https://github.com/passs0/apple-tv-launcher/releases/latest) and install over ADB:
+Download **`apple-tv-launcher-v1.1.0.apk`** from [Releases](https://github.com/passs0/apple-tv-launcher/releases/latest) and install over ADB:
 
 ```zsh
-adb install -r AppleTVLauncher-v1.1.0.apk
+adb install -r apple-tv-launcher-v1.1.0.apk
 ```
 
 Enable the Home/Input/Settings override service and media listener:
