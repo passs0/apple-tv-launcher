@@ -18,11 +18,13 @@
 
 ## What it does
 
-- **tvOS-inspired home layout:** Pitch-black canvas with a 3-app-block-wide Continue Watching row above a 6-column Liquid Glass Dock and 5:3 app grid.
-- **Home screen reordering:** Long-press any app tile to rearrange your Dock and grid directly with the TV remote.
-- **Live Continue Watching:** Pulls active media sessions and Android TV Watch Next channels with automatic artwork lookup.
-- **Translucent control pane:** Press Menu (or remote Input/Settings when Accessibility override is enabled) for a crisp translucent dark left-side control pane with input switching, user profile toggle, Dynamic Text sizing, and per-app lock.
-- **No root required:** Redirects the stock Google TV Home, Input, and Settings screens via a lightweight Accessibility service without touching DRM or bootloader state.
+- **tvOS-inspired home layout:** Pitch-black canvas with a widescreen Continue Watching row above a 6-column Dock and 5:3 app grid.
+- **Home screen reordering:** Long-press any app tile to pin or unpin it from the Dock, move tiles, hide apps, or lock individual apps directly with the TV remote.
+- **Live Continue Watching:** Pulls active media sessions and Android TV Watch Next items using app-provided artwork, falling back to each app's default banner or icon.
+- **Translucent control pane:** Press Menu (or remote Input/Settings when the accessibility service is enabled) for a translucent dark left-side pane with HDMI input switching, user profile toggle, text size toggle, and hidden-app controls.
+- **Top-right volume HUD:** Renders an Apple TV-style pill overlay in the top-right corner when hardware volume or mute keys are pressed.
+- **Minimal clock screensaver:** Adds an "Apple TV" Android TV screensaver that displays a centered rounded clock on a pure black canvas.
+- **No root required:** Redirects the stock Google TV Home, Input, and Settings screens via an accessibility service without touching DRM or bootloader state.
 
 ## Install
 
@@ -40,7 +42,7 @@ adb shell settings put secure accessibility_enabled 1
 adb shell cmd notification allow_listener com.appletvlauncher.tv/com.appletvlauncher.tv.MediaListenerService
 ```
 
-## Build from source
+Or build from source:
 
 ```zsh
 git clone https://github.com/passs0/apple-tv-launcher.git && cd apple-tv-launcher
